@@ -1,3 +1,11 @@
+## Pull-request flow
+
+1. Fork it [https://github.com/mzyy94/pvr.chinachu/fork/](https://github.com/mzyy94/pvr.chinachu/fork/)
+2. Create your feature branch (git checkout -b my-new-feature)
+3. Commit your changes (git commit -am 'Add some feature')
+4. Push to the branch (git push origin my-new-feature)
+5. Create new Pull Request
+
 ## Coding rule
 
 Please follow the coding rules below
@@ -5,7 +13,6 @@ Please follow the coding rules below
 - Tab: Hard tab. Not use spaces
 - Blank line: No contents. No spaces OR tabs.
 - EOF: CRLF
-
 
 ## Commit comment
 
