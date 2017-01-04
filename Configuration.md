@@ -70,4 +70,4 @@ Set enabled if you want to playback real-time recording.
 
 ## Enable program grouping
 Set enabled if you want grouped program list.
-See [Options](Options.md)
+See [Options](Options)

@@ -1,7 +1,7 @@
 Welcome to the pvr.chinachu wiki!
 
-## [Configuration](Configuration.md)
+## [Configuration](Configuration)
 
-## [Options](Options.md)
+## [Options](Options)
 
-## [Contribution](Contribution.md)
+## [Contribution](Contribution)
