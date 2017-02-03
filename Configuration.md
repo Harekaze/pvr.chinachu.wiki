@@ -8,23 +8,11 @@ System -> Add-ons -> My add-ons -> PVR clients -> Chinachu PVR client and select
 ![General menu preview](https://github.com/mzyy94/pvr.chinachu/wiki/images/general.png)
 
 ## Chinachu WUI URL
-Enter **full** Chunachu WUI URL.
+Enter **full** Chunachu WUI URL. (including http:// or https:// protocol)
 
 Examples:
 - http://192.168.100.60:10772/
 - https://user:password@172.18.120.50:8080/
-
-## Mirakurun URL
-Enter **full** Mirakurun HTTP URL.
-
-Examples:
-- http://192.168.100.60:40772/
-- https://user:password@172.18.120.50:8888/
-
-> NOTE: Please enable Mirakurun server in order to access from this add-on.
-> For more details, please see the Mirakurun's
-> [README](https://github.com/Chinachu/Mirakurun/blob/master/README.md).
-
 
 # Streaming
 ![Streaming menu preview](https://github.com/mzyy94/pvr.chinachu/wiki/images/streaming.png)
@@ -64,10 +52,3 @@ Set enabled if you want to show a thumbnail of recorded TV show.
 
 ## Thumbnail position in seconds
 Select a value of thumbnail position in seconds from the beginning of the TV show.
-
-## Playback ongoing recording (Beta)
-Set enabled if you want to playback real-time recording.
-
-## Enable program grouping
-Set enabled if you want grouped program list.
-See [Options](Options)
